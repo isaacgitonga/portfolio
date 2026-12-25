@@ -27,14 +27,12 @@
     "20-page Architectural Risk Audit & Remediation Report"
   ],
   "techStack": {
-    "communityTools": ["PostgreSQL", "Redis", "Zod", "Pino", "OpenAPI"],
-    "internalPackages": ["@core/outbox-engine", "@core/api-key-manager"]
+    "communityTools": ["PostgreSQL", "Redis", "Zod", "Pino", "OpenAPI"]
   },
   "pricing": {
     "model": "turnkey-implementation",
     "anchorText": "Fixed-Rate Package or Custom Scope",
-    "timeline": "2–4 Weeks Delivery",
-    "startingFrom": 4500
+    "timeline": "2–4 Weeks Delivery"
   },
   "articles": {
     "architecture": ["asynchronous-payment-checkout"]

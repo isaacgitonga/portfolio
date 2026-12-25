@@ -1,7 +1,6 @@
 ---
 import Layout from "@/layouts/Layout.astro";
 import InquiryForm from "@/components/react/InquiryForm.tsx";
-import PriceTiers from "@/components/PriceTiers.astro";
 import Socials from "@/components/Socials.astro";
 import CopyIcon from "@/components/CopyIcon.astro";
 import config from "@/app.config.ts";
@@ -32,9 +31,6 @@ const services = rawServices.map((s) => ({
           Have an architectural challenge, a payments platform project, or need support on a backend-heavy build? Let's trace out a solution.
         </p>
       </div>
-
-      <!-- Pricing Scopes -->
-      <PriceTiers />
 
       <hr class="border-surface-border/30" />
 

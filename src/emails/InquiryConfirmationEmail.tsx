@@ -74,7 +74,7 @@ export const InquiryConfirmationEmail = ({
               </Text>
               <Hr className="border-brandBorder m-0 mb-3" />
               <Text className="text-brandTextPrimary text-[14px] leading-[1.6] m-0 mb-2.5">
-                I review all scoping packages personally. You can expect a response within <strong>12 hours</strong>.
+                I review all scoping packages personally. I'll reply within one working day.
               </Text>
               <Text className="text-brandTextMuted text-[12px] leading-[1.5] m-0">
                 If you have supplementary logs, architecture drawings, or database schemas that would help scope your request, please email them directly to <Link href="mailto:advisory@isaacgitonga.com" className="text-brandPrimary no-underline">advisory@isaacgitonga.com</Link> to start the scoping thread.
@@ -84,7 +84,7 @@ export const InquiryConfirmationEmail = ({
             <Hr className="border-brandBorder m-0 mt-8 mb-5" />
             <Section className="text-center text-[10px]">
               <Text className="text-brandTextMutedDark m-0 mb-1">
-                <strong>Isaac Gitonga</strong> {" \u2022 "} Principal Architect & Technical Consultant
+                <strong>Isaac Gitonga</strong> {" \u2022 "} Software Engineer
               </Text>
               <Text className="text-brandTextMutedDark m-0 mb-3">
                 Nairobi, Kenya / Remote {" \u2022 "} <Link href="mailto:advisory@isaacgitonga.com" className="text-brandPrimary no-underline">advisory@isaacgitonga.com</Link>

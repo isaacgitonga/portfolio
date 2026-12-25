@@ -27,14 +27,12 @@
     "20-page Identity & Data Isolation Security Matrix"
   ],
   "techStack": {
-    "communityTools": ["PostgreSQL", "Jose", "Zod", "Argon2", "Next.js"],
-    "internalPackages": ["@core/rbac-middleware", "@core/rls-context", "@core/auth-session"]
+    "communityTools": ["PostgreSQL", "Jose", "Zod", "Argon2", "Next.js"]
   },
   "pricing": {
     "model": "turnkey-implementation",
     "anchorText": "Fixed-Rate Package or Custom Scope",
-    "timeline": "2–3 Weeks Delivery",
-    "startingFrom": 4000
+    "timeline": "2–3 Weeks Delivery"
   },
   "articles": {
     "architecture": ["database-level-row-level-security"]

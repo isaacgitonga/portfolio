@@ -88,7 +88,7 @@ export const InquiryEmail = ({
             <Hr className="border-brandBorder m-0 mt-8 mb-5" />
             <Section className="text-center text-[10px]">
               <Text className="text-brandTextMutedDark m-0 mb-1">
-                <strong>Isaac Gitonga</strong> {" \u2022 "} Principal Architect & Technical Consultant
+                <strong>Isaac Gitonga</strong> {" \u2022 "} Software Engineer
               </Text>
               <Text className="text-brandTextMutedDark m-0 mb-3">
                 Nairobi, Kenya / Remote {" \u2022 "} <Link href="mailto:advisory@isaacgitonga.com" className="text-brandPrimary no-underline">advisory@isaacgitonga.com</Link>

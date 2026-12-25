@@ -1,6 +1,5 @@
 export const INQUIRY_CATEGORY_MAP = {
   "system-architecture-audit": "System Architecture & Risk Auditing",
-  "fractional-cto-leadership": "Fractional CTO & Technical Leadership",
   "dedicated-backend-build": "Dedicated Backend & Infrastructure Build",
   "api-design-integration": "API Design & Integration",
   "database-design-performance": "Database Design & Query Performance",
