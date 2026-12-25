@@ -4,7 +4,7 @@ import Hero from "@/components/Hero.astro";
 import ServiceList from "@/components/ServiceList.astro";
 import FeaturedArchitectureSpec from "@/components/FeaturedArchitectureSpec.astro";
 import { getCollection } from "astro:content";
-import { ArrowUpRight, CircleCheck } from "@lucide/astro";
+import { ArrowUpRight } from "@lucide/astro";
 
 // Fetch featured offers for the homepage
 const rawServices = await getCollection("services");
@@ -21,7 +21,7 @@ const publishedSpecs = rawSpecs
 
 <Layout
   data-page="home"
-  title="Isaac Gitonga | Principal Architect & Systems Consultant"
+  title="Isaac Gitonga | Software Engineer"
   description="Engineering the software your business cannot afford to get wrong. High-integrity systems advisory, payment architecture design, and concurrency-safe backends."
 >
   <!-- Hero Section & Authority Pillars -->
@@ -36,7 +36,7 @@ const publishedSpecs = rawSpecs
           Standalone Engineering Services
         </h2>
         <p class="text-muted font-montserrat text-base">
-          Fixed-scope outcomes designed to guarantee data correctness, system isolation, and operational resilience.
+          Fixed-scope outcomes designed for data correctness, system isolation, and operational resilience.
         </p>
       </div>
       <a
@@ -55,16 +55,12 @@ const publishedSpecs = rawSpecs
   <!-- Section 5: Featured Architecture Spec Blueprint -->
   <FeaturedArchitectureSpec specs={publishedSpecs} />
 
-  <!-- Unified 12-Hour SLA Intake CTA Banner -->
+  <!-- Unified Intake CTA Banner -->
   <section class="max-w-7xl mx-auto px-4 md:px-6 py-12">
     <div class="relative bg-linear-to-r from-surface/90 via-surface-hover/80 to-surface/90 border border-primary/25 rounded-2xl p-8 md:p-12 overflow-hidden flex flex-col md:flex-row justify-between items-center gap-8 shadow-xl">
       <div class="absolute inset-0 bg-[radial-gradient(circle_at_70%_50%,rgba(56,189,248,0.08),transparent)] pointer-events-none"></div>
       
       <div class="space-y-4 z-10 max-w-2xl text-center md:text-left">
-        <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 border border-primary/20 rounded-full text-primary text-[11px] font-mono font-semibold">
-          <CircleCheck size={12} class="text-emerald-400 shrink-0" />
-          <span>Guaranteed Personal Response Within 12 Hours</span>
-        </div>
         <h2 class="text-2xl md:text-3xl font-iceberg font-bold text-foreground leading-tight">
           Facing fragile bottlenecks or preparing for high traffic?
         </h2>

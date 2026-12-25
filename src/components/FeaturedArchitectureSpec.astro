@@ -88,7 +88,7 @@ COMMIT;`,
     title: "Multi-Tenant Context Isolation (Postgres RLS)",
     category: "Security Architecture",
     serviceSlug: "dedicated-backend-build",
-    summary: "Guarantees zero data leakage across customer contexts using database-level Row-Level Security policies and JWT tenant claim extraction.",
+    summary: "Isolates customer data using database-level Row-Level Security policies and JWT tenant claim extraction.",
     flowSteps: [
       { step: "01", name: "API Middleware", desc: "Extracts verified tenant_id from cryptographically signed JWT" },
       { step: "02", name: "DB Connection", desc: "Sets GUC variable `app.current_tenant_id` for current session" },
@@ -217,7 +217,7 @@ CREATE POLICY tenant_isolation_policy ON customer_records
             <FileCode size={13} class="text-teal-400" />
             <span>Production Specification Blueprint</span>
           </span>
-          <span class="text-[10px] text-emerald-400 font-mono">IDEMPOTENCY: GUARANTEED</span>
+          <span class="text-[10px] text-emerald-400 font-mono">IDEMPOTENT</span>
         </div>
         <div class="relative bg-[#030509] border border-zinc-800 rounded-xl p-4 overflow-x-auto max-h-[260px] scrollbar-thin">
           <pre id="rfc-code-block" class="text-cyan-300 font-mono text-xs leading-relaxed"><code>{rfcBlueprints[0].codeSnippet}</code></pre>

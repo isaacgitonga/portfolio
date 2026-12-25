@@ -27,14 +27,12 @@
     "20-page Financial Reconciliation & Audit Protocol Report"
   ],
   "techStack": {
-    "communityTools": ["PostgreSQL", "Redis", "Stripe", "Zod", "Pino"],
-    "internalPackages": ["@core/idempotency-guard", "@core/double-entry-ledger", "@core/payment-outbox"]
+    "communityTools": ["PostgreSQL", "Redis", "Stripe", "Zod", "Pino"]
   },
   "pricing": {
     "model": "turnkey-implementation",
     "anchorText": "Fixed-Rate Package or Custom Scope",
-    "timeline": "2–3 Weeks Delivery",
-    "startingFrom": 5000
+    "timeline": "2–3 Weeks Delivery"
   },
   "articles": {
     "architecture": ["asynchronous-payment-checkout"]
