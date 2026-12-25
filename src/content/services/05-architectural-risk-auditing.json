@@ -27,14 +27,12 @@
     "90-Minute Technical Debrief Session with engineering leads"
   ],
   "techStack": {
-    "communityTools": ["PostgreSQL", "k6", "Clinic.js", "Pino", "pnpm"],
-    "internalPackages": ["@core/audit-cli", "@core/remediation-template"]
+    "communityTools": ["PostgreSQL", "k6", "Clinic.js", "Pino", "pnpm"]
   },
   "pricing": {
     "model": "fixed-scope-audit",
     "anchorText": "Fixed-Rate Diagnostic Sprint",
-    "timeline": "1–2 Weeks Delivery",
-    "startingFrom": 3500
+    "timeline": "1–2 Weeks Delivery"
   },
   "articles": {
     "architecture": ["concurrency-safe-inventory-ledger"]

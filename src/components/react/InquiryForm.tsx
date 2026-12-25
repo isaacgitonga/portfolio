@@ -124,7 +124,7 @@ export default function InquiryForm({ services = [] }: Props) {
                 Inquiry Sent.
               </h2>
               <p className="text-muted text-sm max-w-md mx-auto font-montserrat leading-relaxed font-medium">
-                Your inquiry has been successfully sent. You can expect a response within 12 hours.
+                Your inquiry has been successfully sent. I'll reply within one working day.
               </p>
             </div>
             <button

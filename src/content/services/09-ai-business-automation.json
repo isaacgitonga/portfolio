@@ -2,13 +2,13 @@
   "id": "09-ai-business-automation",
   "slug": "ai-business-automation",
   "title": "AI Business Automation & Process Optimization",
-  "summary": "Replace manual operational labor with zero-hallucination document extraction pipelines, CRM enrichment, and automated workflows.",
+  "summary": "Replace manual operational labor with document extraction pipelines, CRM enrichment, and automated workflows.",
   "category": "ai-agents-automation",
   "problem": {
-    "headline": "Manual Ops Labor & Fragile Zapier Hacks",
+    "headline": "Manual Ops Labor & Workflows That Fail Silently",
     "points": [
       "Manual tasks (invoices, lead qualification, support routing) burning hundreds of operational hours.",
-      "Fragile low-code Zapier hacks failing silently and producing hallucinated data.",
+      "Automations that fail silently and nobody notices until a customer does.",
       "Unmanaged AI integrations lacking audit trails and human-in-the-loop fallback bounds."
     ]
   },
@@ -27,14 +27,12 @@
     "Operational Maintenance & Confidence Threshold Runbook"
   ],
   "techStack": {
-    "communityTools": ["OpenAI", "Vercel AI SDK", "Zod", "PostgreSQL", "Resend"],
-    "internalPackages": ["@core/ai-invoice-parser", "@core/ai-lead-qualifier", "@core/ai-audit-trail"]
+    "communityTools": ["OpenAI", "Vercel AI SDK", "Zod", "PostgreSQL", "Resend"]
   },
   "pricing": {
     "model": "turnkey-implementation",
     "anchorText": "Fixed-Rate Package or Custom Scope",
-    "timeline": "2–4 Weeks Delivery",
-    "startingFrom": 3500
+    "timeline": "2–4 Weeks Delivery"
   },
   "articles": {
     "architecture": ["asynchronous-payment-checkout"]
