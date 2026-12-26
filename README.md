@@ -51,15 +51,15 @@ src/
 ├── pages/            Routes: /, /about, /work, /architecture, /services, /automation, /inquiry
 ├── components/  layouts/  animations/  styles/  utils/  types/  constants/
 └── app.config.ts     Profile links, availability and service keys
-docs/                 Build specs: wireframes, schemas, canonical copy, decision log
+docs/                 Update rules, schemas, decision log, plans, and older specs
 ```
 
 ## Content and docs
 
 - Pages render from the collections in `src/content/`, validated by the schemas in `src/schema/`.
-- `docs/` holds how the site is built: [`wireframes.md`](docs/wireframes.md) (sitemap and page breakdowns),
-  [`schemas.md`](docs/schemas.md), [`copy.md`](docs/copy.md) (canonical copy), and
-  [`overrides.md`](docs/overrides.md) (the decision log). `blueprint.md` is a superseded draft.
+- `docs/` holds how the site is built: [`updates.md`](docs/updates.md) (how it's kept up to date), [`schemas.md`](docs/schemas.md)
+  and [`overrides.md`](docs/overrides.md) (the decision log). `wireframes.md`, `copy.md` and `blueprint.md` describe an
+  earlier version of the site.
 - Business facts (positioning, service definitions and statuses, case-study context) are owned outside this repo.
   Copy here follows them. [`AGENTS.md`](AGENTS.md) spells out the boundary and the working rules for coding agents.
 

@@ -4,7 +4,7 @@
 
 The positioning itself (the line, readers, voice, services, pricing policy, proof, brand) lives in Atlas, in `Positioning.md` at the root of `~/atlas`, and in the service notes in `~/atlas/services/`. This file holds only what changes when the site's code changes: pages, fields and calls to action. It is input for planning, not a build instruction: nothing here is implemented until Isaac says so.
 
-Note: `AGENTS.md` still points to the archived Atlas (`~/DevStudio/atlas`) and describes the old nine-service positioning (§5–§6). Updating it to `~/atlas` and the new positioning is part of the overhaul.
+Note: `AGENTS.md` was rewritten on 26 December 2026. It now points to the current Atlas and no longer describes the old positioning.
 
 ## Pages
 Keep the pages and the build; change what each page says and who it says it to.
@@ -31,7 +31,7 @@ Keep the pages and the build; change what each page says and who it says it to.
 Stays dark. The terminal and telemetry touches go (stats panel, code-style labels, monospace headings). No full restyle: the visual identity is redone with the public name in June 2027.
 
 ## Service content and schema
-Each Atlas service note holds its public sections word for word, and `src/content/services/*.json` is a straight copy. Wording changes start in Atlas; the JSON is never edited by hand. Copying stays manual for now.
+Each Atlas service note holds its public sections word for word, and `src/content/services/*.json` is a straight copy. Wording changes start in Atlas; the JSON is never edited by hand. [`docs/updates.md`](../updates.md) says when and how agents copy it.
 
 | Atlas section | Field it feeds |
 | --- | --- |
@@ -57,4 +57,4 @@ Schema changes to plan:
 1. Websites, Custom Applications and AI Integration notes written in Atlas, public sections in final wording.
 2. Schema changes, then the three service files copied in.
 3. Home, Services, Work, About and Inquiry rewritten; Architecture and Automation handled as above.
-4. `AGENTS.md` updated to the new Atlas path and positioning.
+4. `docs/updates.md`: file names checked against the new pages, and "Until the overhaul is live" deleted.
