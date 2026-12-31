@@ -51,14 +51,14 @@ src/
 ├── pages/            Routes: /, /about, /work, /architecture, /services, /automation, /inquiry
 ├── components/  layouts/  animations/  styles/  utils/  types/  constants/
 └── app.config.ts     Profile links, availability and service keys
-docs/                 Update guide, decision log and plans
+docs/                 Update guide and plans
 ```
 
 ## Content and docs
 
 - Pages render from the collections in `src/content/`, validated by the schemas in `src/schema/`.
-- `docs/` holds [`updates.md`](docs/updates.md) (what to change when the business facts change),
-  [`overrides.md`](docs/overrides.md) (the decision log) and `plans/`.
+- `docs/` holds [`updates.md`](docs/updates.md) (what to change when the business facts change)
+  and `plans/`.
 - Business facts (positioning, service definitions and statuses, case-study context) are owned outside this repo.
   Copy here follows them. [`AGENTS.md`](AGENTS.md) spells out the boundary and the working rules for coding agents.
 

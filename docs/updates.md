@@ -27,7 +27,7 @@ Don't open `clients/` or `reviews/`: no update needs them.
 - **Dependencies:** a security fix that affects this site.
 
 ## When checking for updates without a specific request
-1. Skip anything already in an open pull request, or turned down in `overrides.md`.
+1. Skip anything already in an open pull request, or turned down in a closed one.
 2. Put small repairs in one pull request, and each change that needs a decision in its own.
 3. Tell Isaac what's waiting for him, a line each. If nothing changed, say nothing.
 
