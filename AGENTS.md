@@ -36,6 +36,7 @@ Rules for AI agents working on isaacgitonga.com, Isaac Gitonga's portfolio and s
 - **`develop` goes to `main` by pull request**, when Isaac says it's ready. He previews it on `develop` first.
 - Name branches by type: `feat/*`, `ref/*`, `fix/*`, `chore/*`, `docs/*` or another prefix that fits.
 - **Never merge, never push straight to `main` or `develop`, never force-push.** Isaac approves and merges.
+- **Clean up after a merge without being asked.** When Isaac says a pull request is merged, or you find one at the start of a session, switch to its base branch, pull, then delete the merged branch locally and on GitHub, and any worktree made for it. First check that GitHub shows it as merged and that nothing is uncommitted or unpushed. Never delete `main`, `develop` or `release/*`.
 - The pull request says what changed and why, how it was checked and what needs his decision.
 
 ## This repo is public
