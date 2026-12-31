@@ -35,8 +35,11 @@ Rules for AI agents working on isaacgitonga.com, Isaac Gitonga's portfolio and s
 - **Fixes to the live site** can branch off `main` and open a pull request into `main`. Once one is merged, open a pull request from `main` into `develop` so `develop` has it too.
 - **`develop` goes to `main` by pull request**, when Isaac says it's ready. He previews it on `develop` first.
 - Name branches by type: `feat/*`, `ref/*`, `fix/*`, `chore/*`, `docs/*` or another prefix that fits.
-- **Never merge, never push straight to `main` or `develop`, never force-push.** Isaac approves and merges.
-- **Clean up after a merge without being asked.** When Isaac says a pull request is merged, or you find one at the start of a session, switch to its base branch, pull, then delete the merged branch locally and on GitHub, and any worktree made for it. First check that GitHub shows it as merged and that nothing is uncommitted or unpushed. Never delete `main`, `develop` or `release/*`.
+- **One standalone change per commit**, with small tweaks grouped together. Each commit lands on the base branch as it is, so follow-ups to an open pull request get their own clear commit too.
+- **Rebase onto the base branch before opening a pull request**, then run the checks again. If the branch was already pushed, push it with `--force-with-lease`.
+- **Never merge, never push straight to `main` or `develop`, never force-push either of them.** Isaac approves and merges.
+- **Say in the pull request which merge method to use:** "Rebase and merge" for working branches, "Create a merge commit" between `develop` and `main`. Rebasing between those two would leave them with different copies of the same commits.
+- **Clean up after a merge without being asked.** When Isaac says a pull request is merged, or you find one at the start of a session, switch to its base branch, pull, then delete the merged branch locally and on GitHub, and any worktree made for it. First check that GitHub shows it as merged, that the branch still ends at the pull request's last commit (`headRefOid`), and that it has no uncommitted changes or stashes. If a check fails, leave the branch and say why. Use `git branch -D`: rebased commits get new hashes, so `-d` refuses. Never delete `main`, `develop` or `release/*`.
 - The pull request says what changed and why, how it was checked and what needs his decision.
 
 ## This repo is public
