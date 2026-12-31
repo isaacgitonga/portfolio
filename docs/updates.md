@@ -3,6 +3,7 @@
 Where updates come from and which files they touch. `AGENTS.md` has the rules for making them.
 
 ## From Atlas
+
 Compare what Atlas says now with what the site says now. Don't go by commit history: a missed run would miss a change.
 
 | When this changes in Atlas | It affects |
@@ -21,15 +22,18 @@ Compare what Atlas says now with what the site says now. Don't go by commit hist
 Don't open `clients/` or `reviews/`: no update needs them.
 
 ## Not from Atlas
+
 - **The live site:** broken links, missing images, pages that error, typos.
 - **Vercel:** a failed production build, a runtime error, an inquiry email that didn't send.
 - **A shown project's own repo:** it launched, moved or changed stack.
 - **Dependencies:** a security fix that affects this site.
 
 ## When checking for updates without a specific request
+
 1. Skip anything already in an open pull request, or turned down in a closed one.
 2. Put small repairs in one pull request, and each change that needs a decision in its own.
 3. Tell Isaac what's waiting for him, a line each. If nothing changed, say nothing.
 
 ## Until the overhaul is live
+
 An Atlas change the overhaul already covers is input for the overhaul, not an update. Two kinds still go ahead: taking off something Atlas says shouldn't be shown, and everything under "Not from Atlas". Delete this section when the overhaul goes live.
