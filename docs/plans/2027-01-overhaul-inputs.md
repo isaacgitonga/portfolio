@@ -4,8 +4,6 @@
 
 The positioning itself (the line, readers, voice, services, pricing policy, proof, brand) lives in Atlas, in `Positioning.md` at the root of `~/atlas`, and in the service notes in `~/atlas/services/`. This file holds only what changes when the site's code changes: pages, fields and calls to action. It is input for planning, not a build instruction: nothing here is implemented until Isaac says so.
 
-Note: `AGENTS.md` still points to the archived Atlas (`~/DevStudio/atlas`) and describes the old nine-service positioning (§5–§6). Updating it to `~/atlas` and the new positioning is part of the overhaul.
-
 ## Pages
 Keep the pages and the build; change what each page says and who it says it to.
 
@@ -25,13 +23,13 @@ Keep the pages and the build; change what each page says and who it says it to.
 - One main action across the site: **"Talk to me about your business"**, opening WhatsApp with a pre-filled message, on the new business-only number (being set up by 9 January 2027).
 - A "prefer email?" link opens the short form: name, business, what you need, how to reach you. It keeps sending through Resend. The owner gets a short confirmation: a reply within one working day, plus the WhatsApp link.
 - "Submit System Inquiry" and "Inquire about an Audit" go. The personal number stays off the site.
-- Public email: hello@isaacgitonga.com.
+- Public email: hello@isaacgitonga.com. Left over from the December quick pass: once Isaac confirms the inbox receives mail, replace `advisory@` in `src/app.config.ts`, `src/actions/index.ts` and both templates in `src/emails/`.
 
 ## Look
 Stays dark. The terminal and telemetry touches go (stats panel, code-style labels, monospace headings). No full restyle: the visual identity is redone with the public name in June 2027.
 
 ## Service content and schema
-Each Atlas service note holds its public sections word for word, and `src/content/services/*.json` is a straight copy. Wording changes start in Atlas; the JSON is never edited by hand. Copying stays manual for now.
+Each Atlas service note holds its public sections word for word, and `src/content/services/*.json` is a straight copy. Wording changes start in Atlas; the JSON is never edited by hand. [`docs/updates.md`](../updates.md) says when a note is ready to copy.
 
 | Atlas section | Field it feeds |
 | --- | --- |
@@ -57,4 +55,4 @@ Schema changes to plan:
 1. Websites, Custom Applications and AI Integration notes written in Atlas, public sections in final wording.
 2. Schema changes, then the three service files copied in.
 3. Home, Services, Work, About and Inquiry rewritten; Architecture and Automation handled as above.
-4. `AGENTS.md` updated to the new Atlas path and positioning.
+4. `docs/updates.md`: file names checked against the new pages, and "Until the overhaul is live" deleted.
